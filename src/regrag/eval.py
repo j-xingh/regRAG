@@ -1,0 +1,47 @@
+import csv
+import re
+from collections import defaultdict
+
+from retrieve import BM25Retriever, load_chunks
+
+
+def norm(s):
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def first_hit_rank(results, quote):
+    q = norm(quote)
+    for rank, chunk in enumerate(results, start=1):
+        if q in norm(chunk["text"]):
+            return rank
+    return None
+
+
+def evaluate(retriever, golden, k=10):
+    outcomes = []
+    for row in golden:
+        results = retriever.search(row["question"], k)
+        outcomes.append((row["type"], first_hit_rank(results, row["gold_quote"])))
+    return outcomes
+
+
+def report(name, outcomes):
+    def recall(cutoff, subset):
+        return sum(1 for _, r in subset if r and r <= cutoff) / len(subset)
+
+    mrr = sum(1 / r for _, r in outcomes if r) / len(outcomes)
+    print(f"{name}: R@1={recall(1, outcomes):.2f}  R@5={recall(5, outcomes):.2f}  "
+          f"R@10={recall(10, outcomes):.2f}  MRR={mrr:.2f}  (n={len(outcomes)})")
+    by_type = defaultdict(list)
+    for t, r in outcomes:
+        by_type[t].append((t, r))
+    for t, subset in sorted(by_type.items()):
+        print(f"    {t}: R@5={recall(5, subset):.2f}  (n={len(subset)})")
+
+
+if __name__ == "__main__":
+    with open("data/golden.csv", newline="", encoding="utf-8-sig") as f:
+        golden = list(csv.DictReader(f))
+    chunks = load_chunks()
+    report("bm25", evaluate(BM25Retriever(chunks), golden))
+    
