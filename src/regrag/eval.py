@@ -1,10 +1,7 @@
 import csv
 import re
 from collections import defaultdict
-
-from retrieve import BM25Retriever, load_chunks
-
-
+from retrieve import BM25Retriever, DenseRetriever, HybridRetriever, load_chunks
 def norm(s):
     return re.sub(r"\s+", " ", s).strip().lower()
 
@@ -43,5 +40,8 @@ if __name__ == "__main__":
     with open("data/golden.csv", newline="", encoding="utf-8-sig") as f:
         golden = list(csv.DictReader(f))
     chunks = load_chunks()
-    report("bm25", evaluate(BM25Retriever(chunks), golden))
-    
+    bm25 = BM25Retriever(chunks)
+    dense = DenseRetriever(chunks)
+    report("bm25", evaluate(bm25, golden))
+    report("dense", evaluate(dense, golden))
+    report("hybrid", evaluate(HybridRetriever([bm25, dense]), golden))
