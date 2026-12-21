@@ -4,8 +4,6 @@ Retrieval over Indian banking regulation, with a measured comparison of search m
 
 RegRAG indexes RBI Master Directions for commercial banks and finds the passage that answers a question. The point of the project is not a chatbot. It is an evaluation: which retrieval method finds the right passage most often on a hand-checked question set, and where does each one fail?
 
-**Status:** retrieval and evaluation are done. Answer generation with verified citations is the next step and is not in this repo yet.
-
 ## Results
 
 67 questions, each with the exact sentence that answers it. A search counts as a hit when one of the top-k returned chunks contains that sentence.
@@ -43,14 +41,32 @@ The best method misses 6 of 67 questions in the top 5.
 
 One of the six is partly a flaw in the test: the same rule is stated in two documents, but the quote match only accepts one of them. True recall is probably slightly higher than reported.
 
+## Answer generation
+
+The top 5 chunks from the best retriever go to Gemini 2.5 Flash, which must answer in 1-3 sentences and support every claim with an exact quote and a passage number. Code then checks that each quote appears verbatim in the cited passage (case and whitespace ignored, at least 5 words).
+
+On the same 67 questions:
+
+| Result | Count |
+|---|---|
+| Answered, every quote verified verbatim | 65 |
+| Refused ("not found") | 2 |
+| Answers whose verified citation is in the gold chunk | 61 / 67 (0.91) |
+
+- No fabricated quotes appeared in 65 answered questions.
+- The 0.91 matches retrieval Recall@5, so generation added no loss when the right chunk was retrieved.
+- Of the 6 questions where retrieval missed, the model refused 2 and answered 4 from other passages. Manual review: [X] correct, [Y] partly right, [Z] wrong.
+- Manual spot-check of 6 random other answers: [N] of 6 correct.
+
 ## Limitations
 
 - 67 questions is small. Differences of a few points between methods are not reliable.
 - The questions were AI-drafted from the source text, so some share wording with their answers. This likely favours BM25 and makes keyword search look better than it would on real user questions.
 - Only 3 questions involve tables, which extract poorly from these PDFs. Table handling is effectively untested.
 - Document status (in force vs withdrawn) is not modelled or evaluated.
-- No answer generation or citation checking yet.
-
+- The verifier proves a quote exists in the passage, not that the answer is correct. One answer (q023) pairs a valid citation with an answer to a different question.
+- One model, one run, default settings. I did not measure run-to-run variation.
+- Only a sample of answers was graded by hand.
 ## Run it
 
 ```
@@ -62,6 +78,11 @@ PDFs are not included. Download the RBI Master Directions from rbi.org.in, put t
 ```
 python src/regrag/ingest.py     # PDFs -> data/chunks.jsonl
 python src/regrag/eval.py       # runs all four methods, prints results and failures
+
+pip install google-genai
+$env:GEMINI_API_KEY="your-key"     # PowerShell; never commit the key
+python src/regrag/answer.py        # answers all 67 questions, caches in data/answers_cache.json
+
 ```
 
 The first run downloads the models (about 1.3 GB) and builds the embeddings, which takes several minutes on CPU. Embeddings are cached in `data/embeddings.npy`. Delete that file if you rebuild the chunks.

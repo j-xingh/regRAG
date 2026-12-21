@@ -1,0 +1,901 @@
+{
+ "q001": {
+  "answer": "A bank must amortise any discount or premium on the acquisition of debt securities under FVTPL over the remaining life of the instrument.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "A bank shall amortise any discount or premium on the acquisition of debt securities under FVTPL over the remaining life of the instrument.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q002": {
+  "answer": "A bank must house its technology infrastructure for V-CIP on its own premises, and the connection and interaction must originate from its own secured network domain.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The bank shall house the technology infrastructure in its own premises and the V-CIP connection and interaction shall necessarily originate from its own secured network domain.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q003": {
+  "answer": "To show funding concentration from significant counterparties, instruments, and securitisation, a bank must submit the BLR-2 statement on a monthly basis.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "a bank shall furnish to RBI a statement of Funding Concentration (BLR-2) as per the format given in Annex-II, which will have the details of sources of funding from significant counterparties, significant instruments / products, and details of funding through securitisation on a monthly basis.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q004": {
+  "answer": "Contributions made by debt mutual funds to the Corporate Debt Market Development Fund are subject to a specific risk capital charge of 9 per cent.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The following investments of debt mutual funds / ETFs shall be subject to specific risk capital charge of 9 per cent: (i) Contributions by debt mutual funds to Corporate Debt Market Development Fund (CDMDF) in terms of SEBI Regulations.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q005": {
+  "answer": "A bank must furnish the dividend and profit remittance report to the Reserve Bank's Department of Supervision within a fortnight of declaration.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The report shall be furnished to the Department of Supervision of the Reserve Bank within a fortnight of declaration of dividend / remitting profits to Head Office.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q006": {
+  "answer": "In a financial year, the carrying value of investments sold from the HTM portfolio cannot exceed five percent of the opening carrying value without prior approval.",
+  "citations": [
+   {
+    "passage": 3,
+    "quote": "In any financial year, the carrying value of investments sold out of HTM shall not exceed five per cent of the opening carrying value of the HTM portfolio.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q007": {
+  "answer": "Under the Banking Regulation Act, a bank is required to transfer a minimum sum equivalent to not less than 20 percent of its profit to the Reserve Fund.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "a sum equivalent to not less than 20 per cent of such profit to Reserve Fund. These provisions are a minimum statutory requirement.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q008": {
+  "answer": "Yes, financial assets secured by term deposits with the same bank do not need to be treated as NPAs as long as the required margin is available.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "Financial assets secured by term deposits placed with the same bank, need not be treated as NPAs, provided margin is available.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": false,
+  "cited_gold": false
+ },
+ "q009": {
+  "answer": "A bank must resolve a complaint and establish customer liability within a timeframe specified by its Board-approved policy, which cannot exceed 90 days from receiving the complaint.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "not exceeding 90 days from the date of receipt of the complaint",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q010": {
+  "answer": "A bank must ensure wide publicity of its formulated policies by prominently placing them on its website and displaying them on branch notice boards.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "placing them prominently on the website as well as displaying them on the notice board of its branches.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q011": {
+  "answer": "Yes, banks are required to offer doorstep banking services on a pan-India basis and develop an approved framework for determining where these services apply.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The bank shall offer doorstep banking services on pan India basis.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q012": {
+  "answer": "A bank must immediately notify the RBI in the event of a security breach and the leakage of confidential customer-related information.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "A bank shall immediately notify RBI in the event of breach of security and leakage of confidential customer related information.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q013": {
+  "answer": "When outsourcing to a foreign service provider, a bank must ensure its own right and the RBI's right to conduct an audit or inspection.",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "ensure the right of the bank and RBI to direct and conduct audit or inspection of the service provider based in a foreign jurisdiction",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q014": {
+  "answer": "The Standardised Approach for Counterparty Credit Risk (SA-CCR) must be used to compute exposure for Over-the-Counter derivatives, exchange-traded derivatives, and long settlement transactions.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The SA-CCR shall be used for computing exposure for default risk capital charge for Over-the-Counter (OTC) derivatives (whether centrally cleared or not), exchange-traded derivatives and long settlement transactions.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q015": {
+  "answer": "If an issuer has a short-term exposure with a specific external rating warranting a 150 percent risk weight, all unrated claims on that counterparty, including long-term ones, shall also receive a 150 percent risk weight.",
+  "citations": [
+   {
+    "passage": 5,
+    "quote": "all unrated claims on the same counter- party, whether long-term or short-term, should also receive a 150 per cent risk weight",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": false,
+  "cited_gold": false
+ },
+ "q016": {
+  "answer": "Providing proof of possession of an Aadhaar number is sufficient when the bank is unable to carry out offline verification.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "or (3) the proof of possession of Aadhaar number where the bank cannot carry out the offline verification or any OVD or the equivalent e-document thereof containing the details of their identity and address;",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q017": {
+  "answer": "Banks must undertake ongoing customer due diligence to ensure transactions align with their knowledge of the customer, business, risk profile, and source of funds. They are also required to closely monitor specific transaction types, such as large, complex, or unusual transactions, and align the monitoring intensity with the customer's risk category.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The bank shall undertake ongoing due diligence of customers to ensure that their transactions are consistent with their knowledge about the customers, customers’ business and risk profile, the source of funds / wealth.",
+    "verified": true
+   },
+   {
+    "passage": 2,
+    "quote": "the bank shall necessarily monitor the following types of transactions: (1) Large and complex transactions including RTGS transactions, and those with unusual patterns",
+    "verified": true
+   },
+   {
+    "passage": 2,
+    "quote": "The bank shall align the extent of monitoring with the risk category of the customer.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q018": {
+  "answer": "Banks are required to fair value all instruments in the held-for-trading (HFT) category on a daily basis and record any resulting valuation changes in the Profit and Loss Account.",
+  "citations": [
+   {
+    "passage": 3,
+    "quote": "A bank shall fair value daily all HFT instruments and recognise any valuation change in the Profit and Loss Account.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q019": {
+  "answer": "Not found in the provided text",
+  "citations": [],
+  "status": "not_found",
+  "retrieved_gold": false,
+  "cited_gold": false
+ },
+ "q020": {
+  "answer": "In loan transfers other than loan participation, the legal ownership of the loan must be mandatorily transferred to the transferee to the extent of the economic interest transferred.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "Provided that in cases of loan transfers other than loan participation, legal ownership of the loan shall be mandatorily transferred to the transferee(s) to the extent of economic interest transferred.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q021": {
+  "answer": "The reset of credit enhancement requires the consent of the investors in the securitisation notes.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The reset of credit enhancement would be subject to the consent of the investors in the securitisation notes.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q022": {
+  "answer": "Not found in the provided text",
+  "citations": [],
+  "status": "not_found",
+  "retrieved_gold": false,
+  "cited_gold": false
+ },
+ "q023": {
+  "answer": "A bank must disclose its liquidity coverage ratio covering all four quarters of the relevant financial year, and publish its net stable funding ratio disclosures typically quarterly or half-yearly along with its financial statements or results.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "A bank shall disclose information on its LCR covering all the four quarters of relevant financial year",
+    "verified": true
+   },
+   {
+    "passage": 2,
+    "quote": "A bank shall publish disclosure in a common template along with the publication of its financial statements / results (i.e., typically quarterly or half yearly)",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": false,
+  "cited_gold": false
+ },
+ "q024": {
+  "answer": "No, the risk weights prescribed under paragraphs 7(1) to 7(5) only apply to exposures that are both denominated and funded in Indian Rupees.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The risk weights prescribed under paragraphs 7(1) to 7(5) shall be applied only if such exposures are denominated in Indian Rupees and also funded in Indian Rupees.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q025": {
+  "answer": "When a bank transfers a stressed loan to an ARC at a price below the net book value, it must debit the shortfall to the profit and loss account for that year, and is permitted to use countercyclical or floating provisions to meet this shortfall.",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "bank shall debit the shortfall to the profit and loss account for the year in which the transfer has taken place. A bank is permitted to use countercyclical or floating provisions for meeting any shortfall on transfer of stressed loan when the transfer is at a price below the NBV.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q026": {
+  "answer": "No, transferring a fraud-classified loan to an ARC does not relieve the transferor bank from fixing staff accountability.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The transfer of such loan exposures to an ARC, however, does not absolve the transferor from fixing the staff accountability as required under the extant instructions on frauds.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q027": {
+  "answer": "Under a co-lending arrangement, banks are required to maintain at least a 10 per cent share of individual loans in their books.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "Banks under a CLA shall be required to retain a minimum 10 per cent share of the individual loans in its books.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q028": {
+  "answer": "Banks must have Board-approved policies detailing the valuation of securitisation notes in which they invest, including models, assumptions, and back-testing/stress testing parameters.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "Bank shall have Board approved policies detailing valuation of the securitisation notes in which they have invested.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q029": {
+  "answer": "A tranche is considered a senior tranche when it is effectively backed or secured by a first claim on the entire amount of the underlying pool's assets. Additionally, if all tranches above the first-loss piece are rated, the most highly rated position qualifies as the senior tranche.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "“senior tranche” means a tranche which is effectively backed or secured by a first claim on the entire amount of the assets in the underlying securitised pool; Provided that where all tranches above the first-loss piece are rated, the most highly rated position would be treated as a senior tranche.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q030": {
+  "answer": "Except for specific exceptions, all floating rate loans must be priced by referencing a benchmark, with actual lending rates determined by adding spread components to that benchmark.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "All floating rate loans, except those mentioned in paragraph 45, shall be priced with reference to a benchmark as mentioned in paragraphs 10 to 27.",
+    "verified": true
+   },
+   {
+    "passage": 1,
+    "quote": "When the floating rate advances are linked to a reference benchmark rate, a bank shall determine its actual lending rates by adding the components of spread to the reference benchmark rate.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q031": {
+  "answer": "Yes, the reference benchmark rate used to price loans must be included as part of the loan contract terms.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The reference benchmark rate used for pricing the loans shall form part of the terms of the loan contract.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q032": {
+  "answer": "For the illustrated maturity profile of borrowings, the Marginal Cost of Funds based Lending Rate (MCLR) corresponds to the weighted average tenor of the first three time buckets.",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "For above-mentioned maturity profile of borrowings, the MCLR shall correspond to the weighted average of tenor of the first three time buckets.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q033": {
+  "answer": "Net gains and losses for debt instruments in the AFS category are accumulated in the AFS-Reserve and later recognized in the Profit and Loss Account upon sale or maturity. For equity instruments designated under AFS, any gain or loss on sale is transferred from the AFS-Reserve to the Capital Reserve instead of the Profit and Loss Account.",
+  "citations": [
+   {
+    "passage": 3,
+    "quote": "Upon sale or maturity of a debt instrument in AFS category, the accumulated gain / loss for that security in the AFS-Reserve shall be transferred from the AFS-Reserve and recognized in the Profit and Loss Account",
+    "verified": true
+   },
+   {
+    "passage": 3,
+    "quote": "any gain or loss on sale of such investments shall not be transferred from AFS-Reserve to the Profit and Loss Account. Instead, such gain or loss shall be transferred from AFS-Reserve to the Capital Reserve.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": false,
+  "cited_gold": false
+ },
+ "q034": {
+  "answer": "Yes, a bank is permitted to include the AFS-Reserve as a component of its Common Equity Tier 1 capital, subject to specific regulatory conditions.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "A bank shall reckon AFS-Reserve as part of Common Equity Tier 1 (CET 1) capital subject to paragraph 87 of these Directions.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q035": {
+  "answer": "The Board must review the bank's liquidity risk strategy, policies, and procedures at least annually.",
+  "citations": [
+   {
+    "passage": 3,
+    "quote": "review them at least annually.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q036": {
+  "answer": "A small business customer's funding is treated similarly to retail funding provided the total aggregated funding reaches up to ₹7.5 crore.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "provided total aggregated funding from any such customer is up to ₹7.5 crore (on a consolidated basis where applicable).",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q037": {
+  "answer": "The assumptions used in a bank's cash flow projections must be reasonable, appropriate, adequately documented, and periodically reviewed by the Board or RMC.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The assumptions used in projections of cash flows and measuring liquidity risk, shall be reasonable, appropriate, and adequately documented. They shall also be periodically reviewed by the Board / RMC.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q038": {
+  "answer": "Unsecured substandard exposures are subject to an additional provision of 10 per cent, resulting in a total provision of 25 per cent.",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "The ‘unsecured exposures’ which are identified as ‘substandard’ shall attract additional provision of 10 per cent, i.e., a total of 25 per cent on the outstanding balance",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q039": {
+  "answer": "Substandard infrastructure loan accounts attract a provisioning rate of 20 per cent due to certain safeguards like escrow accounts.",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "infrastructure loan accounts which are classified as sub-standard shall attract a provisioning of 20 per cent",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q040": {
+  "answer": "Asset classification is conducted borrower-wise rather than facility-wise, meaning all facilities granted to a borrower are treated as NPA if any part becomes irregular.",
+  "citations": [
+   {
+    "passage": 5,
+    "quote": "Asset classification shall be borrower-wise and not facility-wise.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q041": {
+  "answer": "A resolution under this Chapter must be invoked no later than 45 days from the declaration date and implemented within 135 days.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "Resolution under this Chapter shall be invoked no later than 45 days from the date of the declaration of the calamity and shall be implemented within 135 days from the date of the declaration.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q042": {
+  "answer": "A specified lender includes a Commercial Bank, specifically including Small Finance Banks (SFBs) but excluding Payments Banks (PBs), Local Area Banks (LABs), and Regional Rural Banks (RRBs).",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "(i) a Commercial Bank (including SFBs but excluding PBs, LABs and RRBs)",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q043": {
+  "answer": "A compromise settlement is allowed because it completely detaches the bank from the borrower, whereas restructuring maintains a continuing exposure fraught with moral hazard.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "a compromise settlement entails a complete detachment of the bank with the borrower. Therefore, permitting a bank to settle with the borrowers as per their commercial judgement would enhance recovery prospects.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q044": {
+  "answer": "No, banks must not solely rely on certificates from Chartered Accountants and should also strengthen their internal controls and credit risk management systems.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The bank must, however, not just depend on the certificates issued by the Chartered Accountants but also strengthen their credit risk management system and internal controls",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q045": {
+  "answer": "A bank must publish its net stable funding ratio disclosure in a common template alongside the publication of its financial statements or results.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "A bank shall publish disclosure in a common template along with the publication of its financial statements / results",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q046": {
+  "answer": "Foreign branches of Indian banks, along with IFSC Banking Units and Offshore Banking Units, must be classified as 'non-integral foreign operations'.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "foreign branches of Indian banks, IFSC Banking Units (IBUs) and Offshore Banking Units (OBUs) set up in India by banks shall be classified as ‘non-integral foreign operations’.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q047": {
+  "answer": "Once the Central KYC Records Registry generates the KYC identifier, the bank must ensure it is communicated to the individual or legal entity, and share it with the customer during account opening.",
+  "citations": [
+   {
+    "passage": 5,
+    "quote": "Once KYC Identifier is generated by CKYCR, the bank shall ensure that the same is communicated to the individual / LE as the case may be.",
+    "verified": true
+   },
+   {
+    "passage": 1,
+    "quote": "once the customer’s KYC Identifier is generated by CKYCR and provided to the bank, the bank shall share the same with the concerned",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q048": {
+  "answer": "Frozen-account funds may be accessed for reasonable professional legal fees after 48 hours in the absence of a negative decision by the MEA, or within 5 working days following notification to the UNSC or its Committee depending on the specific provisions.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "after notification by the MEA of the intention to authorize, where appropriate, access to such funds, assets or resources and in the absence of a negative decision within 48 hours of such notification",
+    "verified": true
+   },
+   {
+    "passage": 2,
+    "quote": "in the absence of a negative decision by the UNSC or its Committee within 5 working days of such notification.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q049": {
+  "answer": "A bank must immediately carry out a customer's instruction to transfer an account to another branch, simultaneously transferring the balance, account opening form, and related documents under advice to the customer.",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "Instructions of a customer for transfer of her / his account to another branch shall be carried out immediately on receipt of, and in accordance with her / his instructions. It shall be ensured that along with the balance of the account, the account opening form, specimen signatures, standing instructions, etc., or the master sheets wherever obtained, are also simultaneously transferred, under advice to the customer.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q050": {
+  "answer": "According to RBI guidelines, bank branches located in places with a population of 10,000 or less are considered rural branches for the non-public business working day rule.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "(2) All branches at places with population of 10,000 or less shall be treated as rural branches.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q051": {
+  "answer": "A bank must establish a risk management framework that comprehensively handles the processes and responsibilities for identifying, measuring, mitigating, managing, and reporting risks related to IT outsourcing.",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "A bank shall put in place a risk management framework that comprehensively deals with the processes and responsibilities for identification, measurement, mitigation, management, and reporting of risks associated with such IT outsourcing arrangements.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q052": {
+  "answer": "A bank must implement multi-factor authentication for accessing its cloud applications.",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "implement multi-factor authentication for access to cloud applications",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q053": {
+  "answer": "No, banks are not permitted to offer a differential rate of interest on green deposits.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The extant guidelines enumerated above do not permit a bank to offer differential rate of interest on green deposits.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q054": {
+  "answer": "Green deposits must be denominated exclusively in Indian Rupees and are not permitted to be in any foreign currency.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The green deposits shall only be denominated in Indian Rupees and not in any foreign currency.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q055": {
+  "answer": "Non-maturity deposits are defined as deposits that can be withdrawn at the depositor's discretion, with or without a penalty.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "‘Non-maturity deposits’ (NMD) means deposits which can be withdrawn, with or without penalty, at the discretion of the depositor.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q056": {
+  "answer": "A bank must apply six interest rate shock scenarios for the economic value of equity (EVE) and two interest rate shock scenarios for net interest income (NII).",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "A bank shall apply six prescribed interest rate shock scenarios to capture parallel and non-parallel gap risks for EVE and two prescribed interest rate shock scenarios for NII",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q057": {
+  "answer": "A bank is permitted to designate up to a maximum of 10 officers as authorised signatories to operate its DEA Fund account.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "A bank shall designate up to a maximum of 10 officers as authorised signatories to operate the bank’s DEA Fund account jointly",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q058": {
+  "answer": "No, banks are prohibited from accepting deposits at the instance of private financiers or unincorporated bodies under arrangements that allow such clients to receive deposits or hold deposit receipts.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "A bank shall not accept deposits at the instance of private financiers / unincorporated bodies under any arrangement which provides for either the issue of deposit receipts favouring the clients of private financiers",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q059": {
+  "answer": "Adjusted Profit After Tax (PAT) is defined as the PAT of the financial year for which the dividend is proposed to be paid minus 50 per cent of Net NPA as on March 31 of that financial year.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "‘Adjusted Profit After Tax (PAT)’ means PAT of the financial year for which the dividend is proposed to be paid minus 50 per cent of Net NPA as on March 31 of the financial year for which the dividend is to be paid",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q060": {
+  "answer": "The Reserve Bank of India directions on the declaration of dividend and remittance of profits take effect starting from the Financial Year 2026-27.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "These Directions shall come into effect from Financial Year (FY) 2026-27.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q061": {
+  "answer": "For a project to be sub-classified as CRE-RH (ADC), the borrower's upfront contribution must be at least 25 per cent of the total project cost, excluding payments from prospective homebuyers.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The upfront contribution by the borrower, excluding any payment received from prospective homebuyers, shall be not less than 25 per cent of the total cost of the project.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q062": {
+  "answer": "During the operational phase of project finance, the risk weight remains at 130 per cent until the borrower entity has both a positive net cash flow sufficient to cover contractual obligations and has started repaying interest and principal dues.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "Till both the conditions are achieved, the risk weight shall continue at 130 per cent even under operational phase.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q063": {
+  "answer": "The capital requirement for foreign exchange and gold options is measured by multiplying the market value of the underlying by 9 per cent.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "For foreign exchange and gold options: the market value of the underlying shall be multiplied by 9 per cent.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q064": {
+  "answer": "When a counterparty has multiple credit ratings, the worst rating is utilized to determine the credit quality and its resulting risk weight.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "In case a counterparty has more than one credit rating, the worst of the ratings shall be used to decide on the credit quality and resultant risk weight.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q065": {
+  "answer": "For ECL computation purposes, any instrument's 12-month probability of default has a minimum regulatory floor of 0.03 per cent.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "The 12-month PD for any instrument, applicable for the purpose of ECL computation, shall be subject to a minimum regulatory floor of 0.03 per cent.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q066": {
+  "answer": "If a bank cannot reliably estimate LGD internally, it may apply backstop LGD values of 65% for the secured portion and 70% for the unsecured portion. For certain specific eligible collaterals, a regulatory LGD of 30% may be applied.",
+  "citations": [
+   {
+    "passage": 1,
+    "quote": "it may apply the following regulatory backstop LGD values: Secured Portion Unsecured Portion Regulatory LGD 65% 70%",
+    "verified": true
+   },
+   {
+    "passage": 1,
+    "quote": "where the bank is unable to compute or reliably estimate LGD internally, it may apply a regulatory LGD of 30%.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ },
+ "q067": {
+  "answer": "For Stage 3 exposures, prudential floors must be mandatorily applied at the individual account level.",
+  "citations": [
+   {
+    "passage": 2,
+    "quote": "in the case of Stage 3 exposures, prudential floors shall be mandatorily applied at the individual account level.",
+    "verified": true
+   }
+  ],
+  "status": "verified",
+  "retrieved_gold": true,
+  "cited_gold": true
+ }
+}
