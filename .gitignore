@@ -1,2 +1,6 @@
+.venv/
+data/pdfs/
 data/embeddings.npy
 data/chunks.jsonl
+scratch/
+__pycache__/

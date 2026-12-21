@@ -36,6 +36,15 @@ def report(name, outcomes):
     for t, subset in sorted(by_type.items()):
         print(f"    {t}: R@5={recall(5, subset):.2f}  (n={len(subset)})")
 
+def show_failures(retriever, hybrid, golden, outcomes, cutoff=5):
+    for row, (_, rank) in zip(golden, outcomes):
+        if rank is None or rank > cutoff:
+            pool_rank = first_hit_rank(hybrid.search(row["question"], 30), row["gold_quote"])
+            print(f"\n{row['id']} ({row['type']})  final rank={rank}  rank in hybrid top-30={pool_rank}")
+            print("Q:", row["question"])
+            print("GOLD:", row["file"], "p", row["page"], "|", row["gold_quote"][:150])
+            for c in retriever.search(row["question"], 2):
+                print("GOT :", c["file"], "p", c["page"], "|", c["text"][:200])
 
 if __name__ == "__main__":
     with open("data/golden.csv", newline="", encoding="utf-8-sig") as f:
@@ -43,6 +52,10 @@ if __name__ == "__main__":
     chunks = load_chunks()
     bm25 = BM25Retriever(chunks)
     dense = DenseRetriever(chunks)
-    report("bm25", evaluate(bm25, golden))
-    report("dense", evaluate(dense, golden))
-    report("hybrid", evaluate(HybridRetriever([bm25, dense]), golden))
+    hybrid = HybridRetriever([bm25, dense])
+    rerank = RerankRetriever(hybrid)
+    results = {}
+    for name, r in [("bm25", bm25), ("dense", dense), ("hybrid", hybrid), ("hybrid+rerank", rerank)]:
+        results[name] = evaluate(r, golden)
+        report(name, results[name])
+    show_failures(rerank, hybrid, golden, results["hybrid+rerank"])
