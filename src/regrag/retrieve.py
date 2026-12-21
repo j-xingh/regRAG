@@ -79,3 +79,8 @@ class RerankRetriever:
         scores = self.model.predict([(query, c["text"]) for c in candidates])
         order = np.argsort(-scores)[:k]
         return [candidates[i] for i in order]
+
+def build_pipeline(chunks):
+    bm25 = BM25Retriever(chunks)
+    dense = DenseRetriever(chunks)
+    return RerankRetriever(HybridRetriever([bm25, dense]))
