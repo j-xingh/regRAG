@@ -1,7 +1,8 @@
 import csv
 import re
 from collections import defaultdict
-from retrieve import BM25Retriever, DenseRetriever, HybridRetriever, load_chunks
+from retrieve import (BM25Retriever, DenseRetriever, HybridRetriever,
+                      RerankRetriever, load_chunks)
 def norm(s):
     return re.sub(r"\s+", " ", s).strip().lower()
 

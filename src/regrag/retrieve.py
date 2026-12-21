@@ -66,3 +66,16 @@ class HybridRetriever:
                 scores[cid] = scores.get(cid, 0) + 1 / (self.rrf_k + rank)
         top = sorted(scores, key=scores.get, reverse=True)[:k]
         return [by_id[cid] for cid in top]
+
+class RerankRetriever:
+    def __init__(self, base, model_name="BAAI/bge-reranker-base", pool=30):
+        from sentence_transformers import CrossEncoder
+        self.base = base
+        self.model = CrossEncoder(model_name)
+        self.pool = pool
+
+    def search(self, query, k=10):
+        candidates = self.base.search(query, self.pool)
+        scores = self.model.predict([(query, c["text"]) for c in candidates])
+        order = np.argsort(-scores)[:k]
+        return [candidates[i] for i in order]
